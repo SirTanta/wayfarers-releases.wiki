@@ -14,6 +14,19 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried the
 
 *A drawing with made-up names, not a picture from the game.*
 
+## TantaSuite, all in one, and every add-on
+
+**[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. How to install it, and the way back: [the TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
+
+| Add-on | What it is for | Its page | Its wiki |
+|---|---|---|---|
+| **GambitsRevamped** | Tell each mate what to do and when. Gear sets are in here too | [page](https://github.com/SirTanta/gambits-revamped-releases) | [wiki](https://github.com/SirTanta/gambits-revamped-releases/wiki) |
+| **SquadsRevamped** | Call, dismiss, recall, and saved squads | [page](https://github.com/SirTanta/squads-revamped-releases) | [wiki](https://github.com/SirTanta/squads-revamped-releases/wiki) |
+| **CampRevamped** | Pick a spot. Your mates hold it, pull, fight and rest | [page](https://github.com/SirTanta/camp-revamped-releases) | [wiki](https://github.com/SirTanta/camp-revamped-releases/wiki) |
+| **Wayfarers (preview)** | Meet the other adventurers of your world and ask them along | [page](https://github.com/SirTanta/wayfarers-releases) | [wiki](https://github.com/SirTanta/wayfarers-releases/wiki) |
+| **Tactician** | What a monster is weak to, and lines to match | [page](https://github.com/SirTanta/tantatac-releases) | [wiki](https://github.com/SirTanta/tantatac-releases/wiki) |
+| **AP XI Radar** | Nearby monsters, hunts, timers and spawn alerts | [page](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | [wiki](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
+
 ## What it is
 
 Your world has PNPCs: player-like characters with lives of their own, made by the XI Forever team. Wayfarers is one tab in the TantaSuite window that helps you find them, ask them along and give them orders. They can say no, and they tell you why. When you part, they go back to what they were doing.
@@ -61,13 +74,6 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 7. Then play testing in the game.
 
 What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
-
-## Part of TantaSuite
-
-Wayfarers is one add-on of TantaSuite, a box of add-ons for XI Forever Offline. You choose which ones you want.
-
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 

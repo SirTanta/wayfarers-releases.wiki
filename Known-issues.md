@@ -27,6 +27,7 @@ The column "On a test server" is about exactly this version on XI Forever v0.5.0
 
 ## Known limits
 
+- **Other add-ons of TantaSuite:** Camp, and how Sneak Attack and Trick Attack work together, still have bugs. The list for all of them: [Known issues of TantaSuite](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 - After you unload Wayfarers, a part of it can keep running for about two minutes.
 - Most PNPCs join only within 10 levels of yours. XI Forever starts its PNPCs at level 1 and they level up as they play, so at a high level there may be nobody near you.
 - Beyond 12 PNPCs some may stand still: XI Forever has no place for more to follow you while its own alliance switch is off.
